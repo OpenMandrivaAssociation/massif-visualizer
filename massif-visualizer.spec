@@ -1,10 +1,10 @@
 Name:           massif-visualizer
 Summary:        Tool for visualizing massif data
 Version:        26.08.3
-Release:        1
+Release:        2
 License:        GPLv2
 Group:          Graphical desktop/KDE
-Url:            https://cgit.kde.org/massif-visualizer.git
+Url:            https://apps.kde.org/massif_visualizer/
 Source0:        http://download.kde.org/stable/release-service/%{version}/src/%{name}-%{version}.tar.xz
 BuildRequires:  cmake(ECM)
 BuildRequires:  cmake(KF6Archive)
